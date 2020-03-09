@@ -6,7 +6,7 @@ To identify API client or server stub tests with pom.xml, run `find samples -nam
 
 ## Continuous Integration
 
-The OpenAPITools Continuous Integration process uses multiple CI tools and configuration files as shown in the table below:
+The OpenAPITools Continuous Integration process uses multiple CI tools and configuration files as shown in the table below. When you submit a Pull Request, the CI tools execute the integration tests as specified in their respective configuration file.
 
 | *CI* | *Config* | *Tests covered* |
 |------|----------|-----------------|
